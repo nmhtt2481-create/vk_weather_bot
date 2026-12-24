@@ -11,7 +11,16 @@ python -m venv .venv                # Python 3.11+
 pip install -r requirements.txt
 ```
 
-Вставьте ключи в `.env` (файл уже создан с заглушками):
+Окружение активируют в каждом новом окне терминала: команда выше работает и в cmd, и в PowerShell. Если при запуске выходит `ModuleNotFoundError: No module named 'dotenv'`, взят системный `python` без пакетов проекта — активируйте окружение.
+
+Когда политика выполнения не даёт запустить `Activate.ps1` (`running scripts is disabled on this system`), окружение можно не активировать, а вызывать его интерпретатор напрямую — вместо `python` пишите `.venv\Scripts\python.exe`:
+
+```powershell
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe main.py
+```
+
+Скопируйте `.env.example` в `.env` (`cp .env.example .env`, в PowerShell — `Copy-Item .env.example .env`) и вставьте вместо заглушек свои ключи. `.env` исключён из репозитория — ключи попадают только в ваш локальный файл:
 
 ```ini
 VK_BOT_TOKEN=your_vk_group_token
