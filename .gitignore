@@ -1,0 +1,17 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Рантайм
+logs/
+.vkbottle/
+
+# Инструменты
+.pytest_cache/
+.ruff_cache/
+.coverage

@@ -1,0 +1,4 @@
+# Python 3.11+
+vkbottle==4.11.0
+python-dotenv==1.2.4
+requests==2.34.2
